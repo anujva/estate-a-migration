@@ -20,3 +20,4 @@ change 19
 change 20
 change 25
 change 26
+change 27 (self-check bug-1 proof)
