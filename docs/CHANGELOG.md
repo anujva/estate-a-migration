@@ -21,3 +21,4 @@ change 20
 change 25
 change 26
 change 27 (self-check bug-1 proof)
+change 28 (self-check verify parity)
