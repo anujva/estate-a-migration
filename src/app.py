@@ -6,3 +6,4 @@ def handler_5(): return 5
 def handler_6(): return 6
 def handler_7(): return 7
 def handler_8(): return 8
+def handler_9(): return 9
