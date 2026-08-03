@@ -24,3 +24,4 @@ change 27 (self-check bug-1 proof)
 change 28 (self-check verify parity)
 change 27
 change reverify-1
+change 31 (baseline incremental test)
